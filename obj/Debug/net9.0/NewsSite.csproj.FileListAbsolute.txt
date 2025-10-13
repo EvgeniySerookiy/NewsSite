@@ -210,3 +210,4 @@
 /Users/evgeniyserookiy/RiderProjects/NewsSite/obj/Debug/net9.0/NewsSite.pdb
 /Users/evgeniyserookiy/RiderProjects/NewsSite/obj/Debug/net9.0/NewsSite.genruntimeconfig.cache
 /Users/evgeniyserookiy/RiderProjects/NewsSite/obj/Debug/net9.0/ref/NewsSite.dll
+/Users/evgeniyserookiy/RiderProjects/NewsSite/obj/Debug/net9.0/NewsSite.sourcelink.json
