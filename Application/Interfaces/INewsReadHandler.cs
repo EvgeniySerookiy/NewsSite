@@ -12,4 +12,8 @@ public interface INewsReadHandler
     Task<Result<IEnumerable<GetNewsRequest>, Error>> GetLatestNews(
         [FromQuery] int count,
         CancellationToken cancellationToken);
+    
+    Task<Result<GetNewsRequest, Error>> GetNewsById(
+        int id,
+        CancellationToken cancellationToken);
 }

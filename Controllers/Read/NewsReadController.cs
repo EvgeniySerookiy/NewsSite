@@ -24,4 +24,14 @@ public class NewsReadController(INewsReadHandler newsReadHandler) : ApplicationC
         
         return result.ToActionResult();
     }
+    
+    [HttpGet("{id}")]
+    public async Task<ActionResult> GetNewsById(
+        int id,
+        CancellationToken cancellationToken)
+    {
+        var result = await newsReadHandler.GetNewsById(id, cancellationToken);
+        
+        return result.ToActionResult();
+    }
 }

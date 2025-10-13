@@ -24,6 +24,7 @@ public class Error
 
     public static Error Failure(string code, string message) =>
         new(code, message, ErrorType.Failure);
+    
 }
 
 public enum ErrorType

@@ -45,6 +45,7 @@ export default function Home() {
                                 image={newsItem.imageUrl}
                                 title={translation.title}
                                 subtitle={translation.subtitle}
+                                id={newsItem.id}
                             />
                         );
                     })}

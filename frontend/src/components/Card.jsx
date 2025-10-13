@@ -1,8 +1,12 @@
-export default function Card({image, title, subtitle}) {
+import {useNavigate} from "react-router-dom";
+
+export default function Card({image, title, subtitle, id}) {
+    const navigate = useNavigate();
+    
     return (
         <div
             className="w-auto h-auto bg-[#2C2C2C] rounded-lg border border-[#444444] flex flex-col transition-all duration-300 hover:border-gray-400 cursor-pointer overflow-hidden relative"
-            // onClick={handleClick}
+            onClick={() => navigate(`/news/${id}`)}
         >
             <div className="w-full h-[180px] bg-[#141414] flex items-center justify-center rounded-t-lg overflow-hidden">
                 {image ? (
